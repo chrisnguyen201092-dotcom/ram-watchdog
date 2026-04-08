@@ -8,6 +8,7 @@
 $rules = @{
     "python"             = 8192   # 8 GB
     "node"               = 4096   # 4 GB
+    "bun"                = 4096   # 4 GB
     "com.docker.backend" = 16384  # 16 GB (warn only)
 }
 
